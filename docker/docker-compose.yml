@@ -1,0 +1,13 @@
+services:
+  hadoop:
+    build: .
+    container_name: mandi-hadoop
+    hostname: localhost
+    tty: true
+    stdin_open: true
+    ports: ["50070:50070", "8088:8088"]
+    volumes:
+      - ../:/project
+      - hadoop-data:/data
+volumes:
+  hadoop-data:

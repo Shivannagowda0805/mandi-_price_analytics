@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Thu Dec 10 08:00:08 UTC 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.10.2.0 - (1582446): instance a816c00e-01a2-5ef7-8250-0000077c9550 
+on database directory /opt/metastore_db with class loader sun.misc.Launcher$AppClassLoader@2c8d66b2 
+Loaded from file:/opt/hive/lib/derby-10.10.2.0.jar
+java.vendor=Private Build
+java.runtime.version=1.8.0_452-8u452-ga~us1-0ubuntu1~20.04-b09
+user.dir=/project
+os.name=Linux
+os.arch=amd64
+os.version=6.18.58.1-microsoft-standard-WSL2
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''

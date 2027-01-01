@@ -1,0 +1,89 @@
+commodity,mean_price,std_dev,cv_percent
+Cabbage,1481.25,1080.49,72.94
+Drumstick,6375.0,3878.39,60.84
+Chilly Capsicum,3600.0,2177.15,60.48
+Banana,2721.43,1643.57,60.39
+Ginger(Green),5028.57,2999.86,59.66
+Ridgeguard(Tori),3068.0,1544.01,50.33
+Brinjal,2436.62,1222.67,50.18
+Tomato,2188.0,1026.19,46.9
+Coconut,18658.5,8649.03,46.35
+Cucumbar(Kheera),1657.14,708.84,42.77
+Rice,4251.47,1812.51,42.63
+Sweet Potato,2400.0,993.31,41.39
+Jowar(Sorghum),4595.88,1800.91,39.19
+Arecanut(Betelnut/Supari),30206.73,11455.97,37.93
+Sweet Pumpkin,933.33,339.93,36.42
+Cauliflower,2513.67,868.29,34.54
+Carrot,2969.2,1020.78,34.38
+Bottle gourd,1800.0,616.44,34.25
+Capsicum,3500.0,1154.7,32.99
+Beetroot,2200.0,659.0,29.95
+Green Chilli,3210.0,928.92,28.94
+Corriander seed,15169.5,4330.5,28.55
+Pomegranate,10166.67,2896.36,28.49
+Karbuja(Musk Melon),1950.0,550.0,28.21
+Wheat,3886.57,1090.56,28.06
+Paddy(Common),3515.23,982.44,27.95
+Dry Chillies,23958.33,6578.35,27.46
+Sesamum(Sesame,11985.67,3220.39,26.87
+Raddish,2569.13,649.49,25.28
+Knool Khol,3680.0,910.82,24.75
+Ladies Finger,2921.88,710.79,24.33
+Beans,3637.0,877.09,24.12
+Apple,10833.33,2460.8,22.72
+Garlic,13533.33,3039.01,22.46
+Onion,3981.82,878.86,22.07
+Potato,1934.63,403.04,20.83
+Snakeguard,1666.67,339.93,20.4
+Groundnut,7616.44,1527.38,20.05
+Mustard,9667.0,1933.0,20.0
+Black pepper,62784.83,12431.96,19.8
+Ragi(Finger Millet),3450.0,640.07,18.55
+Black Gram(Urd Beans)(Whole),9140.86,1670.04,18.27
+Bitter gourd,3216.67,578.55,17.99
+Bengal Gram(Gram)(Whole),6990.55,1248.14,17.85
+Grapes,3000.0,500.0,16.67
+Alasande Gram,9504.5,1476.43,15.53
+Foxtail Millet(Navane),5001.0,737.02,14.74
+Tender Coconut,19250.0,2586.02,13.43
+Green Gram(Moong)(Whole),8437.0,1060.18,12.57
+Red gram/Arhar/Tur(whole),9344.4,1157.79,12.39
+Gur(Jaggery),4867.57,595.98,12.24
+Soyabean,6708.9,757.52,11.29
+Water Melon,1350.0,150.0,11.11
+Seemebadnekai,2700.0,300.0,11.11
+Papaya,1350.0,150.0,11.11
+Pineapple,2750.0,250.0,9.09
+Maize,3016.48,264.6,8.77
+Bajra(Pearl Millet/Cumbu),3373.78,291.35,8.64
+Green Gram Dal(Moong Dal),10155.5,844.5,8.32
+Thogrikai,4550.0,250.0,5.49
+Sunflower/Sunflower Seed,7399.5,396.65,5.36
+Cowpea(Lobia/Karamani),9755.0,353.0,3.62
+Safflower,6513.8,180.92,2.78
+Cotton,9596.17,264.09,2.75
+Mousambi(Sweet Lime),3450.0,50.0,1.45
+Bengal Gram Dal(Chana Dal),9405.5,94.5,1.0
+Lint,18000.0,0.0,0.0
+Coriander(Leaves),13719.0,0.0,0.0
+Copra,15000.0,0.0,0.0
+Chikoos(Sapota),3500.0,0.0,0.0
+Chennangi Dal,8100.0,0.0,0.0
+Orange,3500.0,0.0,0.0
+Lime,12000.0,0.0,0.0
+Kulthi(Horse Gram),6250.0,0.0,0.0
+Red gram split/Arhar dal/Tur dal,13100.0,0.0,0.0
+Bunch Beans,3000.0,0.0,0.0
+Dry Grapes,27600.0,0.0,0.0
+Elephant Yam(Suran)/Amorphophallus,2700.0,0.0,0.0
+Seetapal,3000.0,0.0,0.0
+Black Gram Dal(Urd Dal),13850.0,0.0,0.0
+Guava,3500.0,0.0,0.0
+Tamarind Fruit,13750.0,0.0,0.0
+Ground Nut Seed,17000.0,0.0,0.0
+Green Peas,7000.0,0.0,0.0
+Avare Dal,9500.0,0.0,0.0
+Thondekai,2800.0,0.0,0.0
+Green Avare(W),2700.0,0.0,0.0
+Castor Seed,5911.0,0.0,0.0
